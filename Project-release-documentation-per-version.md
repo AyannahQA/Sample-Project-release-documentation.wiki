@@ -1,3 +1,5 @@
+Follow this content per project release per version
+
 **Released on:** Date ex. Mar 02,2018
 
 **Updated on:** Date ex. Apr 02,2018
@@ -10,3 +12,4 @@
 
 **Bug fixes:**
 - all closed bug reports during this iteration
+
