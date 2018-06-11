@@ -13,3 +13,8 @@ Follow this content per project release per version
 **Bug fixes:**
 - all closed bug reports during this iteration
 
+
+
+For reference: you may check this link
+https://help.github.com/articles/creating-releases/
+
